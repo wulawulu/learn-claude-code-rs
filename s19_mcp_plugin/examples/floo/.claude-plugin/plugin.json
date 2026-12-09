@@ -1,0 +1,1 @@
+{"mcpServers":{"apps":{"args":["-y","mcp-remote@0.14.3","https://api.getfloo.com/mcp","--transport","http-only","--header","Authorization:Bearer ${FLOO_KEY}"],"command":"npx","env":{}}},"name":"floo","version":"1.0.0"}
